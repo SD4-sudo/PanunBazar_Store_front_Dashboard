@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { cn } from "@/src/core/libs/utils";
+import { cn } from "@/core/libs/utils";
 
 const Table = React.forwardRef<HTMLTableElement, React.HTMLAttributes<HTMLTableElement>>(
   ({ className, ...props }, ref) => (

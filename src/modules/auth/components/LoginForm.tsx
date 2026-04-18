@@ -33,7 +33,7 @@ export default function LoginForm() {
 
   const onSubmit = (data: LoginFormValues) => {
     console.log("Validated form data ready for API:", data);
-    navigate(APP_ROUTES.DASHBOARD.ROOT);
+    navigate(APP_ROUTES.AUTH.SELECT_STORE);
   };
 
   return (

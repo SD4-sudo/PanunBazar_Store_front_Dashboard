@@ -2,7 +2,7 @@ import * as React from "react";
 import { Slot } from "@radix-ui/react-slot";
 import { ChevronRight, MoreHorizontal } from "lucide-react";
 
-import { cn } from "@/src/core/libs/utils";
+import { cn } from "@/core/libs/utils";
 
 const Breadcrumb = React.forwardRef<
   HTMLElement,

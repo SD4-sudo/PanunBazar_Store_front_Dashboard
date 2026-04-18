@@ -1,7 +1,7 @@
 import * as React from "react";
 import * as TabsPrimitive from "@radix-ui/react-tabs";
 
-import { cn } from "@/src/core/libs/utils";
+import { cn } from "@/core/libs/utils";
 
 const Tabs = TabsPrimitive.Root;
 

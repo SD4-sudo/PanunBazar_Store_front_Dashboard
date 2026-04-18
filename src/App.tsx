@@ -9,7 +9,11 @@ import SideBar from './components/layout/SideBar';
 import Home from './pages/home/Home';
 import Login from './pages/auth/Login'; 
 import Register from './pages/auth/Register';
+import SelectStore from './pages/Select-Store/SelectStore';
 import Contact from './pages/contact/Contact';
+import Templates from './pages/dashboard/store/Templates';
+import MyStore from './pages/dashboard/store/MyStore';
+import Preview from './pages/dashboard/store/Preview';
 
 export default function App() {
   return (
@@ -24,9 +28,15 @@ export default function App() {
         {/* 2. Auth Routes */}
         <Route path={APP_ROUTES.AUTH.LOGIN} element={<Login />} />
         <Route path={APP_ROUTES.AUTH.REGISTER} element={<Register />} />
+        <Route path={APP_ROUTES.AUTH.SELECT_STORE} element={<SelectStore />} />
 
         {/* 3. Protected Dashboard Routes (Nested) */}
         <Route path={APP_ROUTES.DASHBOARD.ROOT} element={<SideBar />}>
+
+          {/* Store Module Routes */}
+          <Route path={APP_ROUTES.DASHBOARD.STORE.TEMPLATES} element={<Templates />} />
+          <Route path={APP_ROUTES.DASHBOARD.STORE.MY_STORE} element={<MyStore />} />
+          <Route path={APP_ROUTES.DASHBOARD.STORE.PREVIEW} element={<Preview />} />
           
           {/* Default Dashboard View */}
           <Route index element={

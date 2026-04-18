@@ -15,7 +15,7 @@ export default function HeroSection() {
           referrerPolicy="no-referrer"
         />
         <div className="absolute inset-0 bg-[#020C04]/30 mix-blend-multiply"></div>
-        <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-[#F8FAF8] to-transparent"></div>
+        <div className="absolute bottom-0 left-0 w-full h-16 bg-gradient-to-t from-[#F8FAF8] to-transparent"></div>
       </div>
 
       <div className="relative z-10 max-w-4xl mx-auto px-6 text-center mt-20">

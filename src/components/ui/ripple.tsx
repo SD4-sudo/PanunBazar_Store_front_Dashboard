@@ -1,5 +1,5 @@
 import { useState, useCallback } from "react";
-import { cn } from "@/src/core/libs/utils";
+import { cn } from "@/core/libs/utils";
 
 interface RippleProps {
   children: React.ReactNode;

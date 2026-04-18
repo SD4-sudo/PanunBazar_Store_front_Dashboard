@@ -1,7 +1,7 @@
 import * as React from "react";
 import { ChevronLeft, ChevronRight, MoreHorizontal } from "lucide-react";
 
-import { cn } from "@/src/core/libs/utils";
+import { cn } from "@/core/libs/utils";
 import { ButtonProps, buttonVariants } from "../ui/button";
 
 const Pagination = ({ className, ...props }: React.ComponentProps<"nav">) => (

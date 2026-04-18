@@ -1,7 +1,7 @@
 import * as React from "react";
 import { Eye, EyeOff } from "lucide-react";
 import { Input } from "../ui/input";
-import { cn } from "@/src/core/libs/utils";
+import { cn } from "@/core/libs/utils";
 
 export interface PasswordInputProps
   extends React.InputHTMLAttributes<HTMLInputElement> {}

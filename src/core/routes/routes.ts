@@ -6,9 +6,16 @@ export const APP_ROUTES = {
   AUTH: {
     LOGIN: '/login',
     REGISTER: '/register',
+    SELECT_STORE: '/select-store',
   },
   DASHBOARD: {
     ROOT: '/dashboard',
+    // Store Module Routes
+    STORE: {
+      TEMPLATES: '/dashboard/store/templates',
+      MY_STORE: '/dashboard/store/my-store',
+      PREVIEW: '/dashboard/store/preview',
+    },
     // Order Module Routes
     ORDERS: '/dashboard/orders',
     ADD_ORDER: '/dashboard/orders/add',

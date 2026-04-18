@@ -1,7 +1,7 @@
 import * as React from "react";
 import * as AlertDialogPrimitive from "@radix-ui/react-alert-dialog";
 
-import { cn } from "@/src/core/libs/utils";
+import { cn } from "@/core/libs/utils";
 import { buttonVariants } from "../ui/button";
 
 const AlertDialog = AlertDialogPrimitive.Root;

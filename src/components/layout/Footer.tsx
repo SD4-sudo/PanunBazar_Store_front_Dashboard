@@ -1,4 +1,4 @@
-import { APP_ROUTES } from '@/src/core/routes/routes';
+import { APP_ROUTES } from '@/core/routes/routes';
 import React from 'react';
 
 export default function Footer() {
